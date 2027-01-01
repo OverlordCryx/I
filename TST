@@ -10628,12 +10628,8 @@ end)
 end)
 end
 if not ok then
-pcall(function()p:Kick("NX | https://whatexploitsare.online  | "..tostring(en).."\nINFO\nHOOK False\nNX_ |NO SOLARA/XENO||")end)
-pcall(function()p:Kick("NX | https://whatexploitsare.online  | "..tostring(en).."\nINFO\nHOOK False\nNX_ |NO SOLARA/XENO||")end)
-task.wait(10)
-game:Shutdown()
-game:Shutdown()
-return
+warn("Solara-Xeno-No-support-Hook-False-no-anti-void-....-")
+warn("Solara-Xeno-No-support-Hook-False-no-anti-void-...-")
 end
 end)
 
